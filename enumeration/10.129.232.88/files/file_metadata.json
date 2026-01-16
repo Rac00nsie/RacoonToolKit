@@ -1,0 +1,100 @@
+{
+  "enumeration/10.129.232.88/spidered_files/IT/Upgrade_Notice.pdf": {
+    "Title": "Upgrade Notice For IT Department",
+    "CreationDate": "D:20250517072232+00'00'",
+    "ModDate": "D:20250517072232+00'00'",
+    "Keywords": "DAGnmrYlJoI,BAF-XVRpOno,0",
+    "Author": "p.agila",
+    "page_count": 2
+  },
+  "enumeration/10.129.232.88/spidered_files/IT/temp_1768574346.txt": {
+    "size_bytes": 4,
+    "created": "2026-01-16T04:02:25.000927",
+    "modified": "2026-01-16T04:02:25.000927",
+    "accessed": "2026-01-16T04:02:54.549127",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/SYSVOL/fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}/GPT.INI": {
+    "size_bytes": 23,
+    "created": "2026-01-16T04:02:37.172108",
+    "modified": "2026-01-16T04:02:37.172108",
+    "accessed": "2026-01-16T04:02:54.549127",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/SYSVOL/fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}/GPT.INI": {
+    "size_bytes": 23,
+    "created": "2026-01-16T04:02:46.611198",
+    "modified": "2026-01-16T04:02:46.611198",
+    "accessed": "2026-01-16T04:02:54.549127",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/License.txt.secrets.json": {
+    "size_bytes": 227,
+    "created": "2026-01-16T04:00:28.708657",
+    "modified": "2026-01-16T04:00:28.708657",
+    "accessed": "2026-01-16T04:02:54.549127",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/KeePass.exe.config.secrets.json": {
+    "size_bytes": 165,
+    "created": "2026-01-16T04:02:16.980282",
+    "modified": "2026-01-16T04:02:16.980282",
+    "accessed": "2026-01-16T04:02:54.553215",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/KeePass.exe.config.secrets.json.secrets.json.secrets.json": {
+    "size_bytes": 982,
+    "created": "2026-01-16T04:00:28.708657",
+    "modified": "2026-01-16T04:00:28.708657",
+    "accessed": "2026-01-16T04:02:54.553215",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/License.txt": {
+    "size_bytes": 18710,
+    "created": "2026-01-16T04:02:19.599878",
+    "modified": "2026-01-16T04:02:19.599878",
+    "accessed": "2026-01-16T04:02:20.127888",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/KeePass.exe.config.secrets.json.secrets.json": {
+    "size_bytes": 462,
+    "created": "2026-01-16T04:02:54.553215",
+    "modified": "2026-01-16T04:02:54.553215",
+    "accessed": "2026-01-16T04:02:54.557302",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/License.txt.secrets.json.secrets.json": {
+    "size_bytes": 464,
+    "created": "2026-01-16T04:02:54.549127",
+    "modified": "2026-01-16T04:02:54.549127",
+    "accessed": "2026-01-16T04:02:54.557302",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  },
+  "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/KeePass.exe.config": {
+    "size_bytes": 763,
+    "created": "2026-01-16T04:02:16.980282",
+    "modified": "2026-01-16T04:02:16.980282",
+    "accessed": "2026-01-16T04:02:54.557302",
+    "permissions": "644",
+    "owner_uid": 0,
+    "group_gid": 0
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "shares": {
+    "IT": {
+      "files": [
+        {
+          "path": "Everything-1.4.1.1026.x64\\everything.exe",
+          "size": 2265104,
+          "size_mb": 2.1601715087890625,
+          "share": "IT",
+          "directory": "Everything-1.4.1.1026.x64",
+          "writable": true
+        },
+        {
+          "path": "Everything-1.4.1.1026.x64\\Everything.lng",
+          "size": 958342,
+          "size_mb": 0.9139461517333984,
+          "share": "IT",
+          "directory": "Everything-1.4.1.1026.x64",
+          "writable": true
+        },
+        {
+          "path": "Everything-1.4.1.1026.x64.zip",
+          "size": 1827464,
+          "size_mb": 1.7428054809570312,
+          "share": "IT",
+          "directory": "",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\KeePass.chm",
+          "size": 768478,
+          "size_mb": 0.7328777313232422,
+          "share": "IT",
+          "directory": "KeePass-2.58",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\KeePass.exe",
+          "size": 3305824,
+          "size_mb": 3.152679443359375,
+          "share": "IT",
+          "directory": "KeePass-2.58",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\KeePass.exe.config",
+          "size": 763,
+          "size_mb": 0.0007276535034179688,
+          "share": "IT",
+          "directory": "KeePass-2.58",
+          "writable": true,
+          "local_path": "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/KeePass.exe.config"
+        },
+        {
+          "path": "KeePass-2.58\\KeePass.XmlSerializers.dll",
+          "size": 463264,
+          "size_mb": 0.441802978515625,
+          "share": "IT",
+          "directory": "KeePass-2.58",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\KeePassLibC32.dll",
+          "size": 609136,
+          "size_mb": 0.5809173583984375,
+          "share": "IT",
+          "directory": "KeePass-2.58",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\KeePassLibC64.dll",
+          "size": 785776,
+          "size_mb": 0.7493743896484375,
+          "share": "IT",
+          "directory": "KeePass-2.58",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\License.txt",
+          "size": 18710,
+          "size_mb": 0.017843246459960938,
+          "share": "IT",
+          "directory": "KeePass-2.58",
+          "writable": true,
+          "local_path": "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/License.txt"
+        },
+        {
+          "path": "KeePass-2.58\\ShInstUtil.exe",
+          "size": 97128,
+          "size_mb": 0.09262847900390625,
+          "share": "IT",
+          "directory": "KeePass-2.58",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\XSL\\KDBX_Common.xsl",
+          "size": 2732,
+          "size_mb": 0.002605438232421875,
+          "share": "IT",
+          "directory": "KeePass-2.58\\XSL",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\XSL\\KDBX_DetailsFull_HTML.xsl",
+          "size": 3556,
+          "size_mb": 0.003391265869140625,
+          "share": "IT",
+          "directory": "KeePass-2.58\\XSL",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\XSL\\KDBX_DetailsLight_HTML.xsl",
+          "size": 3098,
+          "size_mb": 0.0029544830322265625,
+          "share": "IT",
+          "directory": "KeePass-2.58\\XSL",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\XSL\\KDBX_PasswordsOnly_TXT.xsl",
+          "size": 919,
+          "size_mb": 0.0008764266967773438,
+          "share": "IT",
+          "directory": "KeePass-2.58\\XSL",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58\\XSL\\KDBX_Tabular_HTML.xsl",
+          "size": 3100,
+          "size_mb": 0.002956390380859375,
+          "share": "IT",
+          "directory": "KeePass-2.58\\XSL",
+          "writable": true
+        },
+        {
+          "path": "KeePass-2.58.zip",
+          "size": 3225346,
+          "size_mb": 3.075929641723633,
+          "share": "IT",
+          "directory": "",
+          "writable": true
+        },
+        {
+          "path": "temp_1768574346.txt",
+          "size": 4,
+          "size_mb": 3.814697265625e-06,
+          "share": "IT",
+          "directory": "",
+          "writable": true,
+          "local_path": "enumeration/10.129.232.88/spidered_files/IT/temp_1768574346.txt"
+        },
+        {
+          "path": "Upgrade_Notice.pdf",
+          "size": 169963,
+          "size_mb": 0.16208934783935547,
+          "share": "IT",
+          "directory": "",
+          "writable": true,
+          "local_path": "enumeration/10.129.232.88/spidered_files/IT/Upgrade_Notice.pdf"
+        }
+      ],
+      "directories": [
+        "Everything-1.4.1.1026.x64",
+        "KeePass-2.58",
+        "KeePass-2.58\\Languages",
+        "KeePass-2.58\\Plugins",
+        "KeePass-2.58\\XSL"
+      ],
+      "writable": true
+    },
+    "NETLOGON": {
+      "files": [],
+      "directories": [],
+      "writable": false
+    },
+    "SYSVOL": {
+      "files": [
+        {
+          "path": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\GPT.INI",
+          "size": 23,
+          "size_mb": 2.193450927734375e-05,
+          "share": "SYSVOL",
+          "directory": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}",
+          "writable": false,
+          "local_path": "enumeration/10.129.232.88/spidered_files/SYSVOL/fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}/GPT.INI"
+        },
+        {
+          "path": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE\\comment.cmtx",
+          "size": 552,
+          "size_mb": 0.00052642822265625,
+          "share": "SYSVOL",
+          "directory": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE",
+          "writable": false
+        },
+        {
+          "path": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE\\Registry.pol",
+          "size": 4828,
+          "size_mb": 0.004604339599609375,
+          "share": "SYSVOL",
+          "directory": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE",
+          "writable": false
+        },
+        {
+          "path": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\GPT.INI",
+          "size": 23,
+          "size_mb": 2.193450927734375e-05,
+          "share": "SYSVOL",
+          "directory": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}",
+          "writable": false,
+          "local_path": "enumeration/10.129.232.88/spidered_files/SYSVOL/fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}/GPT.INI"
+        },
+        {
+          "path": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE\\comment.cmtx",
+          "size": 552,
+          "size_mb": 0.00052642822265625,
+          "share": "SYSVOL",
+          "directory": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE",
+          "writable": false
+        },
+        {
+          "path": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE\\Registry.pol",
+          "size": 2012,
+          "size_mb": 0.001918792724609375,
+          "share": "SYSVOL",
+          "directory": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE",
+          "writable": false
+        }
+      ],
+      "directories": [
+        "fluffy.htb",
+        "fluffy.htb\\DfsrPrivate",
+        "fluffy.htb\\Policies",
+        "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}",
+        "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE",
+        "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE\\Microsoft",
+        "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE\\Microsoft\\Windows NT",
+        "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE\\Scripts",
+        "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE\\Scripts\\Shutdown",
+        "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\MACHINE\\Scripts\\Startup",
+        "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\USER",
+        "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}",
+        "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE",
+        "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE\\Microsoft",
+        "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE\\Microsoft\\Windows NT",
+        "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE\\Scripts",
+        "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE\\Scripts\\Shutdown",
+        "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\MACHINE\\Scripts\\Startup",
+        "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\USER",
+        "fluffy.htb\\scripts"
+      ],
+      "writable": false
+    }
+  },
+  "downloaded_files": [
+    {
+      "path": "KeePass-2.58\\KeePass.exe.config",
+      "size": 763,
+      "size_mb": 0.0007276535034179688,
+      "share": "IT",
+      "directory": "KeePass-2.58",
+      "writable": true,
+      "local_path": "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/KeePass.exe.config"
+    },
+    {
+      "path": "KeePass-2.58\\License.txt",
+      "size": 18710,
+      "size_mb": 0.017843246459960938,
+      "share": "IT",
+      "directory": "KeePass-2.58",
+      "writable": true,
+      "local_path": "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/License.txt"
+    },
+    {
+      "path": "temp_1768574346.txt",
+      "size": 4,
+      "size_mb": 3.814697265625e-06,
+      "share": "IT",
+      "directory": "",
+      "writable": true,
+      "local_path": "enumeration/10.129.232.88/spidered_files/IT/temp_1768574346.txt"
+    },
+    {
+      "path": "Upgrade_Notice.pdf",
+      "size": 169963,
+      "size_mb": 0.16208934783935547,
+      "share": "IT",
+      "directory": "",
+      "writable": true,
+      "local_path": "enumeration/10.129.232.88/spidered_files/IT/Upgrade_Notice.pdf"
+    },
+    {
+      "path": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\GPT.INI",
+      "size": 23,
+      "size_mb": 2.193450927734375e-05,
+      "share": "SYSVOL",
+      "directory": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}",
+      "writable": false,
+      "local_path": "enumeration/10.129.232.88/spidered_files/SYSVOL/fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}/GPT.INI"
+    },
+    {
+      "path": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\GPT.INI",
+      "size": 23,
+      "size_mb": 2.193450927734375e-05,
+      "share": "SYSVOL",
+      "directory": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}",
+      "writable": false,
+      "local_path": "enumeration/10.129.232.88/spidered_files/SYSVOL/fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}/GPT.INI"
+    }
+  ],
+  "interesting_files": [
+    {
+      "path": "KeePass-2.58\\KeePass.exe.config",
+      "size": 763,
+      "size_mb": 0.0007276535034179688,
+      "share": "IT",
+      "directory": "KeePass-2.58",
+      "writable": true,
+      "local_path": "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/KeePass.exe.config"
+    },
+    {
+      "path": "KeePass-2.58\\License.txt",
+      "size": 18710,
+      "size_mb": 0.017843246459960938,
+      "share": "IT",
+      "directory": "KeePass-2.58",
+      "writable": true,
+      "local_path": "enumeration/10.129.232.88/spidered_files/IT/KeePass-2.58/License.txt"
+    },
+    {
+      "path": "temp_1768574346.txt",
+      "size": 4,
+      "size_mb": 3.814697265625e-06,
+      "share": "IT",
+      "directory": "",
+      "writable": true,
+      "local_path": "enumeration/10.129.232.88/spidered_files/IT/temp_1768574346.txt"
+    },
+    {
+      "path": "Upgrade_Notice.pdf",
+      "size": 169963,
+      "size_mb": 0.16208934783935547,
+      "share": "IT",
+      "directory": "",
+      "writable": true,
+      "local_path": "enumeration/10.129.232.88/spidered_files/IT/Upgrade_Notice.pdf"
+    },
+    {
+      "path": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}\\GPT.INI",
+      "size": 23,
+      "size_mb": 2.193450927734375e-05,
+      "share": "SYSVOL",
+      "directory": "fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}",
+      "writable": false,
+      "local_path": "enumeration/10.129.232.88/spidered_files/SYSVOL/fluffy.htb\\Policies\\{31B2F340-016D-11D2-945F-00C04FB984F9}/GPT.INI"
+    },
+    {
+      "path": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}\\GPT.INI",
+      "size": 23,
+      "size_mb": 2.193450927734375e-05,
+      "share": "SYSVOL",
+      "directory": "fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}",
+      "writable": false,
+      "local_path": "enumeration/10.129.232.88/spidered_files/SYSVOL/fluffy.htb\\Policies\\{6AC1786C-016F-11D2-945F-00C04fB984F9}/GPT.INI"
+    }
+  ],
+  "statistics": {
+    "total_files": 25,
+    "total_dirs": 25,
+    "downloaded_count": 6,
+    "downloaded_bytes": 189486
+  }
+}

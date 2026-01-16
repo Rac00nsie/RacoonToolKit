@@ -1,0 +1,8 @@
+# User specific exclusions
+lessons_learned/
+md files/
+*.md
+
+# Python system exclusions
+__pycache__/
+*.pyc

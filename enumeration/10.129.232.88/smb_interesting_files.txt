@@ -1,0 +1,6 @@
+IT\KeePass-2.58\KeePass.exe.config
+IT\KeePass-2.58\License.txt
+IT\temp_1768574346.txt
+IT\Upgrade_Notice.pdf
+SYSVOL\fluffy.htb\Policies\{31B2F340-016D-11D2-945F-00C04FB984F9}\GPT.INI
+SYSVOL\fluffy.htb\Policies\{6AC1786C-016F-11D2-945F-00C04fB984F9}\GPT.INI

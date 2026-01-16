@@ -1,0 +1,23 @@
+[
+  {
+    "username": "ca_svc",
+    "spn": "ADCS/ca.fluffy.htb",
+    "etype": "RC4-HMAC",
+    "crack_mode": "hashcat -m 13100 or john --format=krb5tgs",
+    "timestamp": "2026-01-16T11:05:51.620221"
+  },
+  {
+    "username": "ldap_svc",
+    "spn": "LDAP/ldap.fluffy.htb",
+    "etype": "RC4-HMAC",
+    "crack_mode": "hashcat -m 13100 or john --format=krb5tgs",
+    "timestamp": "2026-01-16T11:05:52.153712"
+  },
+  {
+    "username": "winrm_svc",
+    "spn": "WINRM/winrm.fluffy.htb",
+    "etype": "RC4-HMAC",
+    "crack_mode": "hashcat -m 13100 or john --format=krb5tgs",
+    "timestamp": "2026-01-16T11:05:52.684964"
+  }
+]

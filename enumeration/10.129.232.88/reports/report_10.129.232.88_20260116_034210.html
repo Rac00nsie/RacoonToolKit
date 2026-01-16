@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penetration Test Report - 10.129.232.88</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { padding: 20px; background-color: #f8f9fa; }
+        .severity-CRITICAL { background-color: #dc3545; color: white; }
+        .severity-HIGH { background-color: #fd7e14; color: white; }
+        .severity-MEDIUM { background-color: #ffc107; color: black; }
+        .severity-LOW { background-color: #0dcaf0; color: black; }
+        .severity-INFO { background-color: #6c757d; color: white; }
+        .code-block { background-color: #2d2d2d; color: #f8f8f2; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        .finding-card { margin-bottom: 20px; border-left: 5px solid; }
+        .stats-card { text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <h1 class="card-title">🎯 Penetration Test Report</h1>
+                <hr>
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Target IP:</strong> 10.129.232.88</p>
+                        <p><strong>Hostname:</strong> fluffy.htb</p>
+                        <p><strong>Domain:</strong> fluffy.htb</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p><strong>Report Generated:</strong> 2026-01-16 03:42:10</p>
+                        <p><strong>Scan Type:</strong> Active Directory Enumeration</p>
+                        <p><strong>Vulnerabilities Found:</strong> <span class="badge bg-danger">1</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="row mb-4">
+            <div class="col-md-3">
+                <div class="card stats-card">
+                    <h3 class="text-primary">0</h3>
+                    <p>Valid Credentials</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card">
+                    <h3 class="text-danger">0</h3>
+                    <p>Hashes Extracted</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card">
+                    <h3 class="text-info">10</h3>
+                    <p>Users Enumerated</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card">
+                    <h3 class="text-warning">0</h3>
+                    <p>Files Spidered</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Executive Summary -->
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h3>📋 Executive Summary</h3>
+            </div>
+            <div class="card-body">
+                <p>Automated enumeration identified <strong>1 security findings</strong> on target 10.129.232.88 (fluffy.htb.fluffy.htb).</p>
+                
+        <ul>
+            <li><span class="badge severity-CRITICAL">CRITICAL</span> 0 finding(s)</li>
+            <li><span class="badge severity-HIGH">HIGH</span> 1 finding(s)</li>
+            <li><span class="badge severity-MEDIUM">MEDIUM</span> 0 finding(s)</li>
+        </ul>
+        <p><strong>Primary Risk:</strong> Kerberoastable Service Accounts</p>
+        
+            </div>
+        </div>
+
+        <!-- Vulnerabilities -->
+        <div class="card mb-4">
+            <div class="card-header bg-danger text-white">
+                <h3>🚨 Vulnerabilities</h3>
+            </div>
+            <div class="card-body">
+                
+            <div class="card finding-card border-warning mb-3">
+                <div class="card-header">
+                    <span class="badge severity-HIGH">HIGH</span>
+                    <strong>Finding #1: Kerberoastable Service Accounts</strong>
+                </div>
+                <div class="card-body">
+                    <p><strong>Description:</strong> Found 4 accounts with Service Principal Names (SPNs)</p>
+                    <p><strong>Impact:</strong> Attacker can request TGS tickets and crack passwords offline (no lockout risk)</p>
+                    <p><strong>Remediation:</strong> Use strong passwords (25+ characters) for service accounts. Consider gMSA.</p>
+                    <p><strong>Evidence:</strong><br>• ca_svc<br>• ldap_svc<br>• winrm_svc</p>
+                </div>
+            </div>
+            
+            </div>
+        </div>
+
+        <!-- Credentials -->
+        
+
+        <!-- Kerberoastable Accounts -->
+        
+        <div class="card mb-4">
+            <div class="card-header bg-warning text-dark">
+                <h3>🎫 Kerberoastable Accounts</h3>
+            </div>
+            <div class="card-body">
+                <p class="alert alert-warning">These accounts can be Kerberoasted (offline password cracking)</p>
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Username</th>
+                            <th>Service Principal Names (SPNs)</th>
+                            <th>Password Last Set</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+            <tr>
+                <td><strong>ca_svc</strong></td>
+                <td>• ADCS/ca.fluffy.htb</td>
+                <td>2025-04-17 16:07:50.136702+00:00</td>
+            </tr>
+            
+            <tr>
+                <td><strong>ldap_svc</strong></td>
+                <td>• LDAP/ldap.fluffy.htb</td>
+                <td>2025-04-17 16:17:00.599546+00:00</td>
+            </tr>
+            
+            <tr>
+                <td><strong>winrm_svc</strong></td>
+                <td>• WINRM/winrm.fluffy.htb</td>
+                <td>2025-05-18 00:51:16.786913+00:00</td>
+            </tr>
+            
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+
+        <!-- Spidered Files -->
+        
+
+        <!-- Users -->
+        
+        <div class="card mb-4">
+            <div class="card-header bg-info text-white">
+                <h3>👥 Enumerated Users (10 total)</h3>
+            </div>
+            <div class="card-body">
+                <table class="table table-sm table-striped">
+                    <thead>
+                        <tr>
+                            <th>Username</th>
+                            <th>Description</th>
+                            <th>Source</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+            <tr>
+                <td>Unknown</td>
+                <td></td>
+                <td>LDAP</td>
+            </tr>
+            
+            <tr>
+                <td>Administrator</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+            <tr>
+                <td>Guest</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+            <tr>
+                <td>krbtgt</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+            <tr>
+                <td>ca_svc</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+            <tr>
+                <td>ldap_svc</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+            <tr>
+                <td>p.agila</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+            <tr>
+                <td>winrm_svc</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+            <tr>
+                <td>j.coffey</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+            <tr>
+                <td>j.fleischman</td>
+                <td>N/A</td>
+                <td>SMB</td>
+            </tr>
+            
+                    </tbody>
+                </table>
+                
+            </div>
+        </div>
+        
+
+        <!-- Shares -->
+        
+
+        <!-- Recommendations -->
+        <div class="card mb-4">
+            <div class="card-header bg-success text-white">
+                <h3>✅ Recommendations</h3>
+            </div>
+            <div class="card-body">
+                <ol><li>Implement strong password policy (minimum 25 characters for service accounts)</li><li>Use Group Managed Service Accounts (gMSA) for service accounts</li><li>Enable Advanced Audit Policy for suspicious activity detection</li><li>Review and restrict SMB share permissions</li><li>Implement least privilege access model</li><li>Monitor for Kerberoasting attempts (Event ID 4769)</li><li>Force password reset for compromised accounts</li><li>Consider implementing LAPS for local admin passwords</li></ol>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center text-muted mt-4">
+            <p>Generated by Native Python AD Enumeration Tool</p>
+            <p>Report ID: 10.129.232.88_20260116034210</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

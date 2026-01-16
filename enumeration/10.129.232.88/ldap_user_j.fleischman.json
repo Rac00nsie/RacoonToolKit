@@ -1,0 +1,19 @@
+{
+  "dn": "CN=Joel Fleischman,CN=Users,DC=fluffy,DC=htb",
+  "sam_account_name": "j.fleischman",
+  "user_principal_name": "j.fleischman@fluffy.htb",
+  "display_name": "Joel Fleischman",
+  "description": "",
+  "mail": "",
+  "title": "",
+  "department": "",
+  "member_of": [],
+  "admin_count": "",
+  "user_account_control": "66048",
+  "password_last_set": "2025-05-16 14:46:55.245853+00:00",
+  "last_logon": "2026-01-16 14:39:43.409756+00:00",
+  "when_created": "2025-04-19 12:11:41+00:00",
+  "spn": [],
+  "object_sid": "S-1-5-21-497550768-2797716248-2627064577-1606",
+  "is_admin": false
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "username": "DC01$",
+    "spns": [
+      "Dfsr-12F9A27C-BF97-4787-9364-D31B6C55EB04/DC01.fluffy.htb",
+      "ldap/DC01.fluffy.htb/ForestDnsZones.fluffy.htb",
+      "ldap/DC01.fluffy.htb/DomainDnsZones.fluffy.htb",
+      "DNS/DC01.fluffy.htb",
+      "GC/DC01.fluffy.htb/fluffy.htb",
+      "RestrictedKrbHost/DC01.fluffy.htb",
+      "RestrictedKrbHost/DC01",
+      "RPC/0d4aff1c-992e-4755-96b3-f6395eff3d00._msdcs.fluffy.htb",
+      "HOST/DC01/FLUFFY",
+      "HOST/DC01.fluffy.htb/FLUFFY",
+      "HOST/DC01",
+      "HOST/DC01.fluffy.htb",
+      "HOST/DC01.fluffy.htb/fluffy.htb",
+      "E3514235-4B06-11D1-AB04-00C04FC2DCD2/0d4aff1c-992e-4755-96b3-f6395eff3d00/fluffy.htb",
+      "ldap/DC01/FLUFFY",
+      "ldap/0d4aff1c-992e-4755-96b3-f6395eff3d00._msdcs.fluffy.htb",
+      "ldap/DC01.fluffy.htb/FLUFFY",
+      "ldap/DC01",
+      "ldap/DC01.fluffy.htb",
+      "ldap/DC01.fluffy.htb/fluffy.htb"
+    ],
+    "groups": [
+      "CN=Pre-Windows 2000 Compatible Access,CN=Builtin,DC=fluffy,DC=htb",
+      "CN=Cert Publishers,CN=Users,DC=fluffy,DC=htb"
+    ],
+    "pwd_last_set": "2025-05-18 00:49:42.503927+00:00"
+  },
+  {
+    "username": "ca_svc",
+    "spns": [
+      "ADCS/ca.fluffy.htb"
+    ],
+    "groups": [
+      "CN=Service Accounts,CN=Users,DC=fluffy,DC=htb",
+      "CN=Cert Publishers,CN=Users,DC=fluffy,DC=htb"
+    ],
+    "pwd_last_set": "2025-04-17 16:07:50.136702+00:00"
+  },
+  {
+    "username": "ldap_svc",
+    "spns": [
+      "LDAP/ldap.fluffy.htb"
+    ],
+    "groups": [
+      "CN=Service Accounts,CN=Users,DC=fluffy,DC=htb"
+    ],
+    "pwd_last_set": "2025-04-17 16:17:00.599546+00:00"
+  },
+  {
+    "username": "winrm_svc",
+    "spns": [
+      "WINRM/winrm.fluffy.htb"
+    ],
+    "groups": [
+      "CN=Service Accounts,CN=Users,DC=fluffy,DC=htb",
+      "CN=Remote Management Users,CN=Builtin,DC=fluffy,DC=htb"
+    ],
+    "pwd_last_set": "2025-05-18 00:51:16.786913+00:00"
+  }
+]
