@@ -1,6 +1,7 @@
 # User specific exclusions
 lessons_learned/
 md files/
+enumeration/
 *.md
 
 # Python system exclusions

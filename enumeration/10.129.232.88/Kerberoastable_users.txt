@@ -1,4 +1,0 @@
-DC01$
-ca_svc
-ldap_svc
-winrm_svc
